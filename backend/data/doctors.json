@@ -1,0 +1,88 @@
+[
+  {
+    "_id": "doc1",
+    "name": "Dr. Sarah Connor",
+    "email": "sarah.connor@mediscan.ai",
+    "password": "$2a$10$7x2N09KCe876gXQx5sN4UOX2nZ1fGg2oFzL73U6Gj58r7gq4Y5D4e",
+    "role": "doctor",
+    "specialization": "Pulmonologist",
+    "experience": 12,
+    "hospital": "Metro Pulmonary Clinic",
+    "fees": 150,
+    "availability": [
+      "Monday 9:00 AM - 1:00 PM",
+      "Wednesday 2:00 PM - 6:00 PM",
+      "Friday 9:00 AM - 1:00 PM"
+    ],
+    "ratings": 4.8,
+    "createdAt": "2026-05-22T07:20:36.464Z"
+  },
+  {
+    "_id": "doc2",
+    "name": "Dr. James Carter",
+    "email": "james.carter@mediscan.ai",
+    "password": "$2a$10$7x2N09KCe876gXQx5sN4UOX2nZ1fGg2oFzL73U6Gj58r7gq4Y5D4e",
+    "role": "doctor",
+    "specialization": "General Physician",
+    "experience": 15,
+    "hospital": "City Health General Hospital",
+    "fees": 80,
+    "availability": [
+      "Tuesday 10:00 AM - 4:00 PM",
+      "Thursday 10:00 AM - 4:00 PM"
+    ],
+    "ratings": 4.6,
+    "createdAt": "2026-05-22T07:20:36.464Z"
+  },
+  {
+    "_id": "doc3",
+    "name": "Dr. Elena Rostova",
+    "email": "elena.rostova@mediscan.ai",
+    "password": "$2a$10$7x2N09KCe876gXQx5sN4UOX2nZ1fGg2oFzL73U6Gj58r7gq4Y5D4e",
+    "role": "doctor",
+    "specialization": "Neurologist",
+    "experience": 8,
+    "hospital": "Neuro Care & Spine Institute",
+    "fees": 200,
+    "availability": [
+      "Monday 2:00 PM - 6:00 PM",
+      "Thursday 9:00 AM - 1:00 PM"
+    ],
+    "ratings": 4.9,
+    "createdAt": "2026-05-22T07:20:36.464Z"
+  },
+  {
+    "_id": "doc4",
+    "name": "Dr. Aaron Vance",
+    "email": "aaron.vance@mediscan.ai",
+    "password": "$2a$10$7x2N09KCe876gXQx5sN4UOX2nZ1fGg2oFzL73U6Gj58r7gq4Y5D4e",
+    "role": "doctor",
+    "specialization": "Cardiologist",
+    "experience": 18,
+    "hospital": "Saint Jude Cardiovascular Center",
+    "fees": 250,
+    "availability": [
+      "Wednesday 9:00 AM - 3:00 PM",
+      "Friday 2:00 PM - 6:00 PM"
+    ],
+    "ratings": 5,
+    "createdAt": "2026-05-22T07:20:36.464Z"
+  },
+  {
+    "_id": "doc5",
+    "name": "Dr. Priya Patel",
+    "email": "priya.patel@mediscan.ai",
+    "password": "$2a$10$7x2N09KCe876gXQx5sN4UOX2nZ1fGg2oFzL73U6Gj58r7gq4Y5D4e",
+    "role": "doctor",
+    "specialization": "Gastroenterologist",
+    "experience": 10,
+    "hospital": "Digestive Health Specialists",
+    "fees": 160,
+    "availability": [
+      "Tuesday 2:00 PM - 6:00 PM",
+      "Friday 9:00 AM - 1:00 PM"
+    ],
+    "ratings": 4.7,
+    "createdAt": "2026-05-22T07:20:36.464Z"
+  }
+]

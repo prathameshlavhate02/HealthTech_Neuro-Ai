@@ -1,0 +1,14 @@
+[
+  {
+    "_id": "5l1rru3vd",
+    "name": "Prasad Prakash Chougule ",
+    "email": "prasadprakash2610@gmail.com",
+    "password": "$2a$10$ckHOCzBnm9sPg7PMf95CTeL7n20.pAW9DItJKKNMPtU3.xa5PfIry",
+    "role": "patient",
+    "age": 30,
+    "gender": "Male",
+    "phone": "555-0100",
+    "createdAt": "2026-05-22T07:20:36.338Z",
+    "updatedAt": "2026-05-22T07:20:36.338Z"
+  }
+]

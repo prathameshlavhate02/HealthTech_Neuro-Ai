@@ -1,0 +1,36 @@
+[
+  {
+    "_id": "qkqrghpjk",
+    "patient": "5l1rru3vd",
+    "patientName": "Prasad Prakash Chougule ",
+    "symptoms": [
+      "headache"
+    ],
+    "bodyPart": "Head",
+    "age": 30,
+    "gender": "Male",
+    "duration": 2,
+    "diagnoses": [
+      {
+        "disease": "Migraine",
+        "probability": 45.5,
+        "severity": "Medium",
+        "precautions": [
+          "Rest in a quiet, dark room",
+          "Apply a cold compress to your forehead",
+          "Avoid bright screens and loud noises",
+          "Stay hydrated and avoid trigger foods (like caffeine/cheese)"
+        ],
+        "specialist": "Neurologist",
+        "is_emergency": false
+      }
+    ],
+    "maxSeverity": "Medium",
+    "isEmergency": false,
+    "recommendations": [
+      "Ensure you get sufficient rest and monitor your condition. Follow the listed precautions."
+    ],
+    "createdAt": "2026-05-22T07:21:42.876Z",
+    "updatedAt": "2026-05-22T07:21:42.876Z"
+  }
+]

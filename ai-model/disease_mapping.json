@@ -1,0 +1,192 @@
+{
+  "diseases": [
+    {
+      "name": "COVID-19",
+      "symptoms": {
+        "fever": 3,
+        "cough": 3,
+        "fatigue": 2,
+        "loss_of_taste_smell": 5,
+        "shortness_of_breath": 4,
+        "sore_throat": 1
+      },
+      "specialist": "Pulmonologist",
+      "severity": "High",
+      "precautions": [
+        "Isolate yourself from others for 5-10 days",
+        "Monitor your blood oxygen levels regularly",
+        "Keep hydrated and get plenty of rest",
+        "Take paracetamol for fever relief"
+      ],
+      "is_emergency": false
+    },
+    {
+      "name": "Influenza (Flu)",
+      "symptoms": {
+        "fever": 4,
+        "cough": 3,
+        "headache": 3,
+        "sore_throat": 2,
+        "fatigue": 3,
+        "runny_nose": 2
+      },
+      "specialist": "General Physician",
+      "severity": "Medium",
+      "precautions": [
+        "Get plenty of rest and avoid strenuous activity",
+        "Drink warm liquids and stay hydrated",
+        "Take over-the-counter flu medicines",
+        "Wash hands frequently to avoid spreading"
+      ],
+      "is_emergency": false
+    },
+    {
+      "name": "Common Cold",
+      "symptoms": {
+        "cough": 2,
+        "runny_nose": 4,
+        "sore_throat": 3,
+        "fatigue": 1,
+        "headache": 1
+      },
+      "specialist": "General Physician",
+      "severity": "Low",
+      "precautions": [
+        "Stay hydrated with warm water and teas",
+        "Use saline nasal sprays for congestion",
+        "Gargle with warm salt water for throat relief",
+        "Get extra sleep"
+      ],
+      "is_emergency": false
+    },
+    {
+      "name": "Migraine",
+      "symptoms": {
+        "headache": 5,
+        "nausea": 3,
+        "dizziness": 2,
+        "fatigue": 1
+      },
+      "specialist": "Neurologist",
+      "severity": "Medium",
+      "precautions": [
+        "Rest in a quiet, dark room",
+        "Apply a cold compress to your forehead",
+        "Avoid bright screens and loud noises",
+        "Stay hydrated and avoid trigger foods (like caffeine/cheese)"
+      ],
+      "is_emergency": false
+    },
+    {
+      "name": "Gastroenteritis (Stomach Flu)",
+      "symptoms": {
+        "diarrhea": 4,
+        "vomiting": 4,
+        "nausea": 3,
+        "abdominal_pain": 3,
+        "fever": 1
+      },
+      "specialist": "Gastroenterologist",
+      "severity": "Medium",
+      "precautions": [
+        "Sip oral rehydration salts (ORS) slowly",
+        "Follow the BRAT diet (Bananas, Rice, Applesauce, Toast)",
+        "Avoid dairy, caffeine, and fatty foods",
+        "Wash hands thoroughly after bathroom visits"
+      ],
+      "is_emergency": false
+    },
+    {
+      "name": "Acute Cardiac Event (Heart Attack Risk)",
+      "symptoms": {
+        "chest_pain": 5,
+        "shortness_of_breath": 4,
+        "dizziness": 3,
+        "nausea": 1,
+        "fatigue": 1
+      },
+      "specialist": "Cardiologist",
+      "severity": "Critical",
+      "precautions": [
+        "CALL EMERGENCY SERVICES IMMEDIATELY",
+        "Sit down and try to remain calm",
+        "Chew an aspirin if recommended by emergency dispatchers",
+        "Do not attempt to drive yourself to the hospital"
+      ],
+      "is_emergency": true
+    },
+    {
+      "name": "Allergic Reaction (Mild to Moderate)",
+      "symptoms": {
+        "rash": 4,
+        "runny_nose": 3,
+        "sore_throat": 1,
+        "fatigue": 1
+      },
+      "specialist": "Allergist",
+      "severity": "Low",
+      "precautions": [
+        "Identify and remove the allergen source",
+        "Take an over-the-counter antihistamine",
+        "Apply calamine lotion to rash/itching areas",
+        "Seek emergency help if throat starts swelling"
+      ],
+      "is_emergency": false
+    },
+    {
+      "name": "Pneumonia",
+      "symptoms": {
+        "fever": 3,
+        "cough": 4,
+        "shortness_of_breath": 5,
+        "chest_pain": 3,
+        "fatigue": 3
+      },
+      "specialist": "Pulmonologist",
+      "severity": "High",
+      "precautions": [
+        "Seek prompt medical examination and chest X-ray",
+        "Take prescribed antibiotics strictly as directed",
+        "Use a cool-mist humidifier in your room",
+        "Monitor breathing rate and blood oxygen"
+      ],
+      "is_emergency": false
+    },
+    {
+      "name": "Acute Appendicitis",
+      "symptoms": {
+        "abdominal_pain": 5,
+        "vomiting": 3,
+        "nausea": 3,
+        "fever": 2
+      },
+      "specialist": "General Surgeon",
+      "severity": "High",
+      "precautions": [
+        "Go to the Emergency Room immediately",
+        "DO NOT eat or drink anything (in case surgery is needed)",
+        "Do not take pain meds or laxatives before evaluation",
+        "Apply a cold pack, do not apply heat"
+      ],
+      "is_emergency": true
+    },
+    {
+      "name": "Generalized Anxiety / Sleep Disorder",
+      "symptoms": {
+        "fatigue": 2,
+        "insomnia": 4,
+        "anxiety": 5,
+        "dizziness": 1
+      },
+      "specialist": "Psychiatrist",
+      "severity": "Medium",
+      "precautions": [
+        "Practice deep breathing or mindfulness exercises",
+        "Establish a consistent sleeping schedule",
+        "Reduce caffeine and alcohol intake",
+        "Consider scheduling a session with a therapist"
+      ],
+      "is_emergency": false
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+[
+  {
+    "_id": "3rou67wxa",
+    "patient": "5l1rru3vd",
+    "doctor": "doc3",
+    "patientName": "Prasad Prakash Chougule ",
+    "doctorName": "Dr. Elena Rostova",
+    "specialization": "Neurologist",
+    "date": "2026-05-23",
+    "slot": "10:30 AM",
+    "notes": "Headache",
+    "type": "video",
+    "status": "pending",
+    "createdAt": "2026-05-22T07:21:59.463Z",
+    "updatedAt": "2026-05-22T07:21:59.463Z"
+  }
+]
